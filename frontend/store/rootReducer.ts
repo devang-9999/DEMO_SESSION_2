@@ -1,10 +1,12 @@
 import { combineReducers } from "@reduxjs/toolkit";
-import authReducer from "@/features/auth/authSlice";
-import messageReducer from "@/features/message/messageSlice";
+import authReducer from "@/redux/auth/authSlice";
+import tasksReducer from "@/redux/tasks/taskSlice";
+import userTaskReducer from "@/redux/userTasks/userTaskSlice";
 
 const rootReducer = combineReducers({
   authenticator: authReducer,
-  messenger: messageReducer,
+  tasks: tasksReducer,
+  userTasks: userTaskReducer,
 });
 
 export default rootReducer;

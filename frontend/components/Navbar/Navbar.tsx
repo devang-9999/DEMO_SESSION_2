@@ -25,10 +25,8 @@ interface NavbarProps {
 }
 
 const navItems = [
-  { name: "About us", path: "/about" },
-  { name: "Portfolio", path: "/portfolio" },
-  { name: "Services", path: "/services" },
-  { name: "Contact us", path: "/contact" },
+  { name: "Join Us", path: "/about" },
+  { name: "Sign In", path: "/portfolio" },
 ];
 
 export default function Navbar({ token, logout }: NavbarProps) {
@@ -52,7 +50,7 @@ export default function Navbar({ token, logout }: NavbarProps) {
 
         <ListItem>
           <Link href="/" className="logo">
-            LOGO
+            KANGAN BOARD
           </Link>
         </ListItem>
 

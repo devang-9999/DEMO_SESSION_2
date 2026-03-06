@@ -1,7 +1,7 @@
 import { configureStore } from "@reduxjs/toolkit";
 import rootReducer from "./rootReducer";
 
-import storage from "redux-persist/lib/storage";
+import storage from "./persistStorage";
 import { persistReducer, persistStore } from "redux-persist";
 
 const persistConfig = {
